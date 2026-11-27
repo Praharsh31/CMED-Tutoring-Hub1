@@ -1,0 +1,8 @@
+streamlit
+mysql-connector-python
+python-dotenv
+pandas
+bcrypt
+fastapi
+uvicorn
+email-validator
