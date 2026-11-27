@@ -6,3 +6,5 @@ bcrypt
 fastapi
 uvicorn
 email-validator
+extra-streamlit-components
+reportlab
