@@ -1,4 +1,3 @@
-
 # CMED Tutoring Hub
 
 A web-based tutoring management system developed for Central Michigan University.
@@ -26,7 +25,7 @@ A web-based tutoring management system developed for Central Michigan University
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Praharsh31/CMED-Tutoring-Hub1.git
 cd CMED-Tutoring-Hub1
 ```
 
@@ -36,7 +35,7 @@ cd CMED-Tutoring-Hub1
 python -m venv .venv
 ```
 
-### 3. Activate it
+### 3. Activate the environment
 
 Windows:
 
@@ -44,7 +43,7 @@ Windows:
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Install packages
+### 4. Install required packages
 
 ```bash
 pip install -r requirements.txt
@@ -52,21 +51,23 @@ pip install -r requirements.txt
 
 ### 5. Configure database credentials
 
-Create a `.env` file in the project root using `.env.example` as a template.
+Create a `.env` file inside the `backend` folder.
 
-Enter your authorized CMU MariaDB credentials.
+Use the values in the root `.env.example` as a template and enter your own authorized CMU MariaDB credentials.
 
 ### 6. Connect to CMU VPN
 
-Open FortiClient and connect to the CMU VPN before starting the application.
+Open FortiClient and connect to the CMU VPN before accessing the university database.
 
 ### 7. Run the application
 
 ```bash
-python -m streamlit run streamlit_app.py
+python -m streamlit run streamlit_app.py --server.port 8503
 ```
 
-Open http://localhost:8503 in your browser.
+Open the application in your browser:
+
+http://localhost:8503
 
 ## Database Access
 
