@@ -3350,7 +3350,7 @@ def admin_students_page(user):
     st.caption("View and manage student accounts.")
 
     rows = admin_db_rows("""
-        SELECT StudentID, StudentName, Email, MedicalSchoolYear, AccountStatus
+        SELECT StudentID, StudentName, Email, AccountStatus
         FROM STUDENT
         ORDER BY StudentName
     """)
@@ -3431,7 +3431,7 @@ def admin_tutors_page(user):
     st.caption("View tutor profiles, account status and availability.")
 
     rows = admin_db_rows("""
-        SELECT TutorID, TutorName, Email, MedicalSchoolYear, AccountStatus, IsActive
+        SELECT TutorID, TutorName, Email, AccountStatus, IsActive
         FROM TUTOR
         ORDER BY TutorName
     """)
