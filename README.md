@@ -66,7 +66,7 @@ Open FortiClient and connect to the CMU VPN before starting the application.
 python -m streamlit run streamlit_app.py
 ```
 
-Open http://localhost:8501 in your browser.
+Open http://localhost:8503 in your browser.
 
 ## Database Access
 
